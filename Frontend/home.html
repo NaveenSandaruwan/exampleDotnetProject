@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Backend Auth Test - Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page page-home">
+    <section class="card">
+      <div class="row between">
+        <h1>Backend Test Home</h1>
+        <button id="logoutBtn" class="secondary">Logout</button>
+      </div>
+
+      <p class="muted">Use the buttons below to call protected endpoints with your saved token.</p>
+
+      <div class="row wrap">
+        <button id="loadStudentsBtn">Load Students</button>
+        <button id="loadTeachersBtn">Load Teachers</button>
+      </div>
+
+      <pre id="output" class="output">No request yet.</pre>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

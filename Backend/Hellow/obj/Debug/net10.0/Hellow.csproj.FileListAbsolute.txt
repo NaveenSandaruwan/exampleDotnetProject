@@ -1,0 +1,14 @@
+E:\VS CODE\DotNet\Backend\Hellow\bin\Debug\net10.0\Hellow.exe
+E:\VS CODE\DotNet\Backend\Hellow\bin\Debug\net10.0\Hellow.deps.json
+E:\VS CODE\DotNet\Backend\Hellow\bin\Debug\net10.0\Hellow.runtimeconfig.json
+E:\VS CODE\DotNet\Backend\Hellow\bin\Debug\net10.0\Hellow.dll
+E:\VS CODE\DotNet\Backend\Hellow\bin\Debug\net10.0\Hellow.pdb
+E:\VS CODE\DotNet\Backend\Hellow\obj\Debug\net10.0\Hellow.GeneratedMSBuildEditorConfig.editorconfig
+E:\VS CODE\DotNet\Backend\Hellow\obj\Debug\net10.0\Hellow.AssemblyInfoInputs.cache
+E:\VS CODE\DotNet\Backend\Hellow\obj\Debug\net10.0\Hellow.AssemblyInfo.cs
+E:\VS CODE\DotNet\Backend\Hellow\obj\Debug\net10.0\Hellow.csproj.CoreCompileInputs.cache
+E:\VS CODE\DotNet\Backend\Hellow\obj\Debug\net10.0\Hellow.dll
+E:\VS CODE\DotNet\Backend\Hellow\obj\Debug\net10.0\refint\Hellow.dll
+E:\VS CODE\DotNet\Backend\Hellow\obj\Debug\net10.0\Hellow.pdb
+E:\VS CODE\DotNet\Backend\Hellow\obj\Debug\net10.0\Hellow.genruntimeconfig.cache
+E:\VS CODE\DotNet\Backend\Hellow\obj\Debug\net10.0\ref\Hellow.dll

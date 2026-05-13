@@ -1,0 +1,10 @@
+GET http://localhost:5062/api/teacher
+Accept: application/json
+
+HTTP/1.1 200  - OK
+connection: close
+content-type: application/json; charset=utf-8
+date: Wed, 13 May 2026 07:09:42 GMT
+server: Kestrel
+transfer-encoding: chunked
+###
