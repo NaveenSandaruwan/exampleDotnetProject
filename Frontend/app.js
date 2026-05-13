@@ -4,9 +4,13 @@ const storageKeys = {
 };
 
 function getConfig() {
+  const storedApiBaseUrl = localStorage.getItem(storageKeys.apiBaseUrl) || "";
+  const apiBaseUrl = storedApiBaseUrl || "https://localhost:5062";
+
   return {
-    apiBaseUrl:
-      localStorage.getItem(storageKeys.apiBaseUrl) || "http://localhost:5062",
+    apiBaseUrl: apiBaseUrl.startsWith("http://localhost:5062")
+      ? apiBaseUrl.replace("http://localhost:5062", "https://localhost:5062")
+      : apiBaseUrl,
     token: localStorage.getItem(storageKeys.token) || "",
   };
 }

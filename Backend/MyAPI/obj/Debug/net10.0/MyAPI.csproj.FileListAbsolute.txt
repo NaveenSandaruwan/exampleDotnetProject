@@ -224,3 +224,4 @@ E:\VS CODE\DotNet\exampleProject\Backend\MyAPI\obj\Debug\net10.0\refint\MyAPI.dl
 E:\VS CODE\DotNet\exampleProject\Backend\MyAPI\obj\Debug\net10.0\MyAPI.pdb
 E:\VS CODE\DotNet\exampleProject\Backend\MyAPI\obj\Debug\net10.0\MyAPI.genruntimeconfig.cache
 E:\VS CODE\DotNet\exampleProject\Backend\MyAPI\obj\Debug\net10.0\ref\MyAPI.dll
+E:\VS CODE\DotNet\exampleProject\Backend\MyAPI\obj\Debug\net10.0\MyAPI.sourcelink.json
